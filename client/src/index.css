@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color — teal theme */
+::selection {
+  background: rgba(20, 184, 166, 0.3);
+  color: #f1f5f9;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-600 hover:bg-brand-700 text-white font-semibold py-2.5 px-6 rounded-lg
+           transition-all duration-200 ease-in-out transform hover:scale-[1.02]
+           shadow-md hover:shadow-lg active:scale-[0.98]
+           focus:outline-none focus:ring-2 focus:ring-brand-400 focus:ring-offset-2 focus:ring-offset-surface-900;
+  }
+
+  .btn-secondary {
+    @apply bg-surface-700 hover:bg-surface-600 text-surface-100 font-medium py-2.5 px-6 rounded-lg
+           border border-surface-600 hover:border-surface-500
+           transition-all duration-200 ease-in-out
+           focus:outline-none focus:ring-2 focus:ring-surface-400 focus:ring-offset-2 focus:ring-offset-surface-900;
+  }
+
+  .btn-accent {
+    @apply bg-gradient-to-r from-accent-500 to-accent-600 hover:from-accent-600 hover:to-accent-700
+           text-white font-semibold py-2.5 px-6 rounded-lg
+           transition-all duration-200 ease-in-out transform hover:scale-[1.02]
+           shadow-md hover:shadow-lg active:scale-[0.98];
+  }
+
+  .btn-gradient {
+    @apply bg-gradient-to-r from-brand-500 via-brand-600 to-accent-600
+           hover:from-brand-600 hover:via-accent-600 hover:to-accent-700
+           text-white font-semibold py-2.5 px-6 rounded-lg
+           transition-all duration-300 ease-in-out transform hover:scale-[1.02]
+           shadow-lg hover:shadow-xl active:scale-[0.98];
+  }
+
+  .input-field {
+    @apply w-full bg-surface-800 border border-surface-600 text-surface-100
+           rounded-lg px-4 py-3 placeholder-surface-400
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500
+           transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-surface-800 border border-surface-700 rounded-xl shadow-card
+           transition-all duration-300 ease-in-out
+           hover:shadow-card-hover hover:border-surface-600;
+  }
+
+  .glass {
+    @apply bg-surface-800/80 backdrop-blur-xl border border-surface-700/50;
+  }
+
+  /* Shimmer skeleton */
+  .skeleton {
+    @apply relative overflow-hidden bg-surface-700/50 rounded-lg;
+  }
+
+  .skeleton::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.04),
+      transparent
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s linear infinite;
+  }
+}

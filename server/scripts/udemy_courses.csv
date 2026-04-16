@@ -1,0 +1,126 @@
+course_id,course_title,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,subject,instructor
+1,The Complete Web Developer Bootcamp,True,1299,185000,45000,380,All Levels,63.5,Web Development,Dr. Angela Yu
+2,React - The Complete Guide,True,1499,210000,52000,490,All Levels,48,Web Development,Maximilian Schwarzmüller
+3,Node.js - The Complete Guide,True,1299,95000,28000,370,All Levels,40.5,Web Development,Maximilian Schwarzmüller
+4,JavaScript Mastery - Zero to Hero,True,999,160000,38000,280,Beginner,36,Web Development,Brad Traversy
+5,Advanced CSS and Sass,True,1199,120000,22000,260,Intermediate,28,Web Development,Jonas Schmedtmann
+6,The Complete Python Bootcamp,True,1399,420000,110000,420,All Levels,22,Data Science,Jose Portilla
+7,Machine Learning A-Z,True,1599,350000,80000,350,Intermediate,44,Data Science,Kirill Eremenko
+8,Deep Learning Specialization,True,1999,180000,42000,310,Expert,55,Data Science,Andrew Ng
+9,Python for Data Science and ML,True,1299,280000,65000,290,Beginner,25,Data Science,Jose Portilla
+10,SQL - MySQL for Data Analytics,True,799,95000,18000,180,Beginner,15.5,Data Science,365 Careers
+11,AWS Certified Solutions Architect,True,1599,190000,55000,330,Intermediate,42,Cloud Computing,Stephane Maarek
+12,Docker and Kubernetes Complete,True,1399,110000,28000,270,Intermediate,35,Cloud Computing,Stephen Grider
+13,Linux Administration Bootcamp,True,899,85000,18000,210,Beginner,22,Cloud Computing,Jason Cannon
+14,DevOps Beginners to Advanced,True,1299,75000,16000,250,All Levels,38,Cloud Computing,Mumshad Mannambeth
+15,Terraform Associate Certification,True,999,45000,9000,180,Intermediate,20,Cloud Computing,HashiCorp Academy
+16,Financial Markets and Investing,True,999,120000,28000,240,Beginner,18,Business Finance,Robert Sedgewick
+17,Complete Excel Masterclass,True,799,350000,85000,320,All Levels,21.5,Business Finance,Kyle Pew
+18,Accounting and Finance Fundamentals,True,899,88000,18000,190,Beginner,16,Business Finance,Chris Haroun
+19,Stock Trading Strategies,True,1199,65000,14000,220,Intermediate,24,Business Finance,Udemy Business
+20,Cryptocurrency and Blockchain,True,999,55000,12000,185,Beginner,19,Business Finance,Suppoman
+21,UI/UX Design with Figma,True,1299,130000,32000,280,All Levels,30,Graphic Design,Daniel Walter Scott
+22,Adobe Photoshop CC Masterclass,True,999,280000,68000,360,Beginner,22,Graphic Design,Martin Perhiniak
+23,Adobe Illustrator Complete Guide,True,899,95000,22000,250,All Levels,26,Graphic Design,Daniel Walter Scott
+24,Blender 3D Modeling Course,True,1199,78000,16000,320,Beginner,45,Graphic Design,CG Cookie
+25,Graphic Design Bootcamp,True,799,110000,25000,230,Beginner,18,Graphic Design,Derrick Mitchell
+26,Guitar Masterclass for Beginners,True,699,92000,22000,260,Beginner,28,Musical Instruments,Erich Andreas
+27,Piano for Beginners,True,599,75000,15000,180,Beginner,24,Musical Instruments,Robin Hall
+28,Music Theory Comprehensive,True,799,45000,11000,200,Intermediate,22,Musical Instruments,Jason Allen
+29,Drums and Percussion Fundamentals,True,699,32000,7000,150,Beginner,16,Musical Instruments,Tommy Igoe
+30,Singing Masterclass,True,899,55000,13000,190,All Levels,20,Musical Instruments,Cheryl Porter
+31,Digital Marketing Complete,True,1299,210000,55000,350,All Levels,42,Marketing,Rob Percival
+32,SEO Mastery 2024,True,999,150000,35000,280,Intermediate,28,Marketing,Moz Academy
+33,Social Media Marketing Strategy,True,799,180000,42000,240,Beginner,22,Marketing,Coursera Official
+34,Content Marketing Masterclass,True,899,85000,18000,200,All Levels,20,Marketing,HubSpot Academy
+35,Google Ads Complete Course,True,1199,70000,16000,270,Intermediate,32,Marketing,Isaac Rudansky
+36,Time Management Mastery,True,599,120000,28000,180,Beginner,14,Personal Development,Brian Tracy
+37,Public Speaking Masterclass,True,799,95000,22000,220,All Levels,18,Personal Development,Chris Anderson
+38,Leadership and Management Skills,True,999,88000,20000,250,Intermediate,24,Personal Development,Chris Croft
+39,Speed Reading Mastery,True,499,65000,15000,120,Beginner,8,Personal Development,Jordan Harry
+40,Emotional Intelligence Guide,True,699,72000,16000,160,All Levels,15,Personal Development,Justin Bariso
+41,TypeScript Masterclass 2024,True,1199,85000,20000,240,Intermediate,28,Web Development,Stephen Grider
+42,Vue.js Complete Developer Guide,True,1099,72000,16000,220,All Levels,32,Web Development,Maximilian Schwarzmüller
+43,Angular - The Complete Guide,True,1399,145000,38000,440,All Levels,34,Web Development,Maximilian Schwarzmüller
+44,Full-Stack Next.js Development,True,1499,68000,14000,280,Intermediate,36,Web Development,Lee Robinson
+45,MERN Stack From Scratch,True,1199,115000,28000,350,All Levels,40,Web Development,Brad Traversy
+46,Django Web Development Bootcamp,True,1099,78000,18000,260,Beginner,30,Web Development,Jose Portilla
+47,REST API Design with Node.js,True,899,62000,14000,200,Intermediate,22,Web Development,Mosh Hamedani
+48,HTML CSS JavaScript for Beginners,True,499,280000,52000,180,Beginner,20,Web Development,Jonas Schmedtmann
+49,Svelte.js Complete Course,True,999,35000,7000,160,Beginner,18,Web Development,Fireship.io
+50,GraphQL with React Complete Guide,True,1099,42000,9000,190,Intermediate,24,Web Development,Stephen Grider
+51,R Programming for Data Science,True,999,85000,18000,220,Beginner,20,Data Science,Kirill Eremenko
+52,Data Engineering with Python,True,1399,55000,12000,280,Intermediate,35,Data Science,Frank Kane
+53,Natural Language Processing,True,1599,48000,11000,260,Expert,30,Data Science,Lazy Programmer
+54,Computer Vision with OpenCV,True,1299,42000,9000,240,Intermediate,28,Data Science,Rajeev Ratan
+55,Statistics for Data Science,True,799,110000,25000,200,Beginner,18,Data Science,365 Careers
+56,Business Intelligence with Tableau,True,1099,95000,22000,250,All Levels,26,Data Science,Kirill Eremenko
+57,TensorFlow Developer Certificate,True,1499,62000,14000,300,Intermediate,38,Data Science,Daniel Bourke
+58,Apache Spark with Python,True,1199,38000,8000,220,Intermediate,24,Data Science,Frank Kane
+59,Power BI Complete Guide,True,999,130000,32000,280,All Levels,30,Data Science,Maven Analytics
+60,Data Visualization with Python,True,899,75000,16000,190,Beginner,22,Data Science,Jose Portilla
+61,Azure Administrator AZ-104,True,1399,65000,15000,290,Intermediate,36,Cloud Computing,Scott Duffy
+62,Google Cloud Platform Essentials,True,1199,55000,12000,240,All Levels,28,Cloud Computing,Google Cloud
+63,Kubernetes for Developers,True,1299,48000,10000,220,Intermediate,26,Cloud Computing,Mumshad Mannambeth
+64,AWS Cloud Practitioner,True,799,180000,42000,200,Beginner,18,Cloud Computing,Stephane Maarek
+65,Cybersecurity Bootcamp 2024,True,1599,72000,16000,350,All Levels,45,Cloud Computing,Nathan House
+66,Ansible for Network Engineers,True,999,35000,7000,180,Intermediate,22,Cloud Computing,James Spurin
+67,CompTIA Security+ Prep,True,1199,88000,20000,280,All Levels,32,Cloud Computing,Jason Dion
+68,CI/CD Pipelines with Jenkins,True,899,42000,9000,180,Intermediate,20,Cloud Computing,James Lee
+69,Networking Fundamentals,True,699,95000,22000,200,Beginner,18,Cloud Computing,David Bombal
+70,Cloud Architecture Patterns,True,1399,32000,7000,240,Expert,30,Cloud Computing,AWS Training
+71,Startup Business Plan Creation,True,899,45000,10000,180,Beginner,14,Business Finance,Evan Kimbrell
+72,Financial Modeling in Excel,True,1299,62000,14000,250,Intermediate,28,Business Finance,365 Careers
+73,Personal Finance Masterclass,True,699,150000,35000,200,Beginner,18,Business Finance,Chris Haroun
+74,Real Estate Investing Guide,True,999,78000,18000,220,All Levels,22,Business Finance,Udemy Business
+75,Project Management Professional,True,1399,95000,25000,300,Intermediate,35,Business Finance,Joseph Phillips
+76,Entrepreneurship Fundamentals,True,799,88000,20000,210,Beginner,20,Business Finance,Evan Kimbrell
+77,Business Analytics with Excel,True,899,72000,16000,240,All Levels,24,Business Finance,Start-Tech Academy
+78,Supply Chain Management,True,999,35000,7000,180,Intermediate,18,Business Finance,Peter Hartley
+79,Tax Planning Strategies,True,699,42000,9000,150,Beginner,14,Business Finance,Mike Adams
+80,Venture Capital and Fundraising,True,1199,28000,6000,200,Expert,22,Business Finance,Chris Haroun
+81,After Effects Motion Graphics,True,1199,85000,20000,300,All Levels,35,Graphic Design,Phil Ebiner
+82,Web Design with Figma 2024,True,999,62000,14000,240,Beginner,24,Graphic Design,Flux Academy
+83,Character Design Masterclass,True,899,45000,10000,220,Intermediate,28,Graphic Design,Scott Harris
+84,Photography Masterclass,True,799,150000,35000,260,All Levels,22,Graphic Design,Phil Ebiner
+85,Video Editing with Premiere Pro,True,1099,110000,26000,280,Beginner,30,Graphic Design,Phil Ebiner
+86,Color Theory for Designers,True,599,38000,8000,140,Beginner,12,Graphic Design,Karen Kavett
+87,Logo Design Complete Course,True,799,55000,12000,200,All Levels,20,Graphic Design,Lindsay Marsh
+88,3D Animation with Maya,True,1399,32000,7000,280,Intermediate,38,Graphic Design,3D Tudor
+89,Digital Illustration Procreate,True,699,72000,16000,180,Beginner,18,Graphic Design,Jazza Studios
+90,InDesign for Publishing,True,599,28000,6000,140,Beginner,14,Graphic Design,Daniel Walter Scott
+91,Ukulele Masterclass,True,499,55000,12000,160,Beginner,18,Musical Instruments,Andy Guitar
+92,Blues Guitar Workshop,True,799,38000,8000,200,Intermediate,24,Musical Instruments,Steve Stine
+93,Electronic Music Production,True,1099,65000,14000,260,All Levels,30,Musical Instruments,Tomas George
+94,Violin for Beginners,True,699,28000,6000,150,Beginner,16,Musical Instruments,Julia Bushkova
+95,FL Studio Music Production,True,999,78000,18000,240,All Levels,28,Musical Instruments,Martin Svensson
+96,Songwriting Masterclass,True,799,42000,9000,180,Intermediate,20,Musical Instruments,Andrea Stolpe
+97,Audio Engineering Fundamentals,True,1199,35000,7000,220,Intermediate,26,Musical Instruments,Graham Cochrane
+98,DJ Course for Beginners,True,599,48000,10000,160,Beginner,16,Musical Instruments,Phil Harris
+99,Music Theory for Producers,True,699,32000,7000,180,All Levels,18,Musical Instruments,Jason Allen
+100,Classical Piano Intermediate,True,899,25000,5000,200,Intermediate,22,Musical Instruments,Ilse Lozoya
+101,Email Marketing Mastery,True,899,92000,22000,240,All Levels,24,Marketing,Mailchimp Academy
+102,YouTube Channel Growth,True,799,130000,32000,200,Beginner,18,Marketing,Matt D'Avella
+103,Facebook Ads Complete Guide,True,1099,85000,20000,260,Intermediate,28,Marketing,Isaac Rudansky
+104,Influencer Marketing Strategy,True,699,48000,10000,160,Beginner,14,Marketing,Shane Barker
+105,Copywriting Secrets,True,999,72000,16000,220,All Levels,22,Marketing,Neville Medhora
+106,Brand Strategy Masterclass,True,1199,55000,12000,240,Intermediate,26,Marketing,Chris Do
+107,TikTok Marketing 2024,True,599,95000,20000,160,Beginner,14,Marketing,Keenya Kelly
+108,Affiliate Marketing Complete,True,899,65000,14000,200,All Levels,20,Marketing,Robby Blanchard
+109,Pinterest Marketing Strategy,True,699,35000,7000,140,Beginner,12,Marketing,Anastasia Blogger
+110,Growth Hacking Fundamentals,True,1099,42000,9000,220,Intermediate,24,Marketing,Davis Jones
+111,Productivity Masterclass,True,699,110000,28000,180,Beginner,16,Personal Development,Thomas Frank
+112,Mindfulness and Meditation,True,499,145000,35000,160,Beginner,12,Personal Development,Giovanni Dienstmann
+113,Critical Thinking Skills,True,599,55000,12000,140,All Levels,14,Personal Development,Michael Kallet
+114,Negotiation Skills Mastery,True,899,72000,16000,200,Intermediate,20,Personal Development,Chris Voss
+115,Memory Improvement Techniques,True,699,88000,20000,180,All Levels,16,Personal Development,Anthony Metivier
+116,Creative Writing Masterclass,True,799,65000,14000,220,Beginner,22,Personal Development,James Patterson
+117,Habits and Self-Discipline,True,599,130000,30000,160,Beginner,14,Personal Development,James Clear
+118,Body Language Communication,True,699,78000,18000,180,All Levels,16,Personal Development,Vanessa Van Edwards
+119,Financial Freedom Blueprint,True,999,95000,22000,240,Intermediate,24,Personal Development,Grant Sabatier
+120,Career Development Strategy,True,799,62000,14000,200,All Levels,18,Personal Development,Andrew LaCivita
+121,Agile and Scrum Masterclass,True,1099,85000,20000,240,All Levels,24,Web Development,Valentin Despa
+122,Data Structures and Algorithms,True,1499,175000,42000,380,Intermediate,40,Web Development,Colt Steele
+123,WordPress Complete Website,True,699,220000,52000,280,Beginner,24,Web Development,Brad Schiff
+124,Ruby on Rails Bootcamp,True,999,45000,10000,220,Beginner,26,Web Development,Rob Percival
+125,Microservices Architecture,True,1399,38000,8000,260,Expert,32,Web Development,Stephen Grider
